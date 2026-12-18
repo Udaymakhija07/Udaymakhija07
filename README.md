@@ -1,6 +1,6 @@
 ### Hi, I'm Uday Prakash Makija
 
-B.Tech (2024–2028) at **IIT Jammu** (Top-2 academic rank) · **Smart India Hackathon 2025 Winner** · **500+ DSA problems** on LeetCode.
+B.Tech (2024–2028) at **IIT Jammu** · **Smart India Hackathon 2025 Winner** · **500+ DSA problems** on LeetCode.
 
 Currently working as a **Software Development Intern** at **Brahmaputra Board (Ministry of Jal Shakti, Govt. of India)**, building and deploying production web portals across workflow digitization, Role-Based Access Control (RBAC), and real-time KPI analytics.
 
